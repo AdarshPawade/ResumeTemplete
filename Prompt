@@ -1,0 +1,55 @@
+# PROMPT 
+
+
+
+**Prompt:**
+
+Create a one-page, ATS-friendly resume as a downloadable PDF, using the layout described below. Use only the details I provide. Do not invent projects, companies, metrics, certifications or skills. If a detail is missing, leave that line out instead of guessing.
+
+**Design and format**
+- Font: Times-style serif throughout, A4 page, about 40pt side margins.
+- Header: name centered in bold (about 24pt), then one contact line with small icons for phone, email, LinkedIn and GitHub. Make the email, LinkedIn and GitHub text clickable links.
+- Section headings: uppercase small caps, with a thin black rule beneath each heading.
+- Education and Experience entries: bold organization or role on the left, location or dates right-aligned, with the degree or internship title in italics on the line below.
+- Bullets: use a bullet character with consistent indent. Start each bullet with an action verb, bold the key technologies and outcomes, and keep each bullet to one or two lines.
+- Projects: project title and technologies on one line, with "Live Demo" and "GitHub" as blue hyperlinked labels on the right. Do not show raw URLs.
+- Use real selectable text only. No images, tables for layout, columns, text boxes or graphics except the small header icons.
+- Keep everything on one page.
+
+**Content**
+
+1. **Header:** [Full Name], [Phone], [Email], [LinkedIn URL], [GitHub URL]
+
+2. **Summary (3 lines max):** Write one short paragraph naming my specialization, [e.g., full-stack web development and data science (AI/ML)], my education level [e.g., B.Tech student and diploma holder in Computer Engineering], and three traits: [e.g., problem-solving ability, quick learner, team player]. No buzzwords and no long lists.
+
+3. **Education (most recent first):**
+   - [Degree / Diploma / SSC name], [College or school name], [City, State] | [Start year] – [End year or "Present"]
+   - [Repeat for each entry]
+
+4. **Experience (most recent first):**
+   - [Job title], [Company name], [City or "Remote"] | [Start month year] – [End month year]
+   - 3 bullets. Each bullet must include what I built or did, the tools used, and a result or scope if I have one: [describe your work in plain words]
+
+5. **Projects (up to 2 or 3):**
+   - [Project name] | [Tech stack, comma-separated] | Live: [URL or "none"] | Code: [GitHub URL]
+   - 2 to 3 bullets each: [describe what it does, the key features, and your role]
+
+6. **Certificates / Extra-curricular:** [Certificate name] – [Platform] ([Start – End dates]); [Achievement, e.g., "200+ DSA problems solved on LeetCode"]; [Leadership or volunteer role, year]
+
+7. **Technical Skills (grouped, bullets):**
+   - Programming Languages: [list]
+   - Databases: [list]
+   - Frameworks: [list]
+   - Tools/Technologies: [list]
+   - Core Concepts: [list]
+
+**Final checks before you output**
+- Spell all names, tech terms and URLs exactly as I provided them.
+- Keep dates in one consistent format.
+- Do not mention any skill, tool or role I did not list.
+- Confirm the file renders on one page and that the links work.
+- Provide the PDF, then a two-line note listing anything I should verify (for example, a date that looks like it may have ended).
+
+---
+
+**Tips for using it:** give the details in the same bracketed order, and add a line at the end such as "Target role: [job title]" so the summary and bullets can be tailored to that job.
